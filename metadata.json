@@ -1,0 +1,26 @@
+{
+    "name": "pcre2",
+    "version": "10.45",
+    "type": "binary",
+    "architecture": "x86_64",
+    "description": "Perl-compatible regular expression library with revised API (PCRE2)",
+    "maintainer": "AnmiTaliDev <anmitali198@gmail.com>",
+    "license": "BSD-3-Clause",
+    "tags": [
+        "pcre2",
+        "regex",
+        "regexp",
+        "pattern-matching",
+        "perl",
+        "library",
+        "system"
+    ],
+    "homepage": "https://www.pcre.org/",
+    "dependencies": [],
+    "conflicts": [],
+    "provides": [
+        "pcre2"
+    ],
+    "replaces": [],
+    "conf": []
+}
